@@ -32,13 +32,6 @@ A 10% drop in the selling price brings the DSCR down to 1.06x and the shareholde
 
 ![debt balance](2_debt_balance.png)
 
-## Run it
-
-```
-pip install -r requirements.txt
-python main.py
-```
-
 All the assumptions are at the top of `main.py`: change them and see what happens. My notes on the concepts, in French, are in the [docs](docs) folder.
 
 ## Sources
